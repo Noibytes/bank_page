@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MY BANK - Login</title>
+
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <style>
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: #0d0d0d;
+        }
+
+
+        /* MAIN CARD */
+
+        .card {
+            width: 380px;
+
+            background-image:
+                linear-gradient(
+                    163deg,
+                    #00ff75 0%,
+                    #3700ff 100%
+                );
+
+            border-radius: 22px;
+
+            transition: all 0.3s;
+        }
+
+
+        .card:hover {
+            box-shadow:
+                0px 0px 30px 1px
+                rgba(0, 255, 117, 0.3);
+        }
+
+
+        .card2 {
+            border-radius: 20px;
+
+            transition: all 0.2s;
+        }
+
+
+        .card2:hover {
+            transform: scale(0.98);
+        }
+
+
+        /* FORM */
+
+        .form {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 12px;
+
+            padding: 2em;
+
+            background-color: #171717;
+
+            border-radius: 20px;
+        }
+
+
+        /* HEADING */
+
+        #heading {
+            text-align: center;
+
+            margin: 1em;
+
+            color: white;
+
+            font-size: 1.6em;
+
+            font-weight: bold;
+        }
+
+
+        .subtitle {
+            text-align: center;
+
+            color: #999;
+
+            margin-top: -15px;
+
+            margin-bottom: 15px;
+        }
+
+
+        /* INPUT FIELD */
+
+        .field {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            border-radius: 25px;
+
+            padding: 12px;
+
+            background-color: #171717;
+
+            box-shadow:
+                inset 2px 5px 10px rgb(5, 5, 5);
+        }
+
+
+        .input-icon {
+            width: 20px;
+
+            height: 20px;
+
+            fill: white;
+
+            flex-shrink: 0;
+        }
+
+
+        .input-field {
+            background: none;
+
+            border: none;
+
+            outline: none;
+
+            width: 100%;
+
+            color: white;
+
+            font-size: 15px;
+        }
+
+
+        .input-field::placeholder {
+            color: #888;
+        }
+
+
+        /* LOGIN BUTTON */
+
+        .login-button {
+            margin-top: 15px;
+
+            padding: 11px;
+
+            border-radius: 8px;
+
+            border: none;
+
+            background-color: #252525;
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+
+        .login-button:hover {
+            background-color: #00ff75;
+
+            color: black;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* BOTTOM LINKS */
+
+        .bottom-links {
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            margin-top: 5px;
+        }
+
+
+        .link-button {
+            background: none;
+
+            border: none;
+
+            color: #00ff75;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            padding: 5px;
+        }
+
+
+        .link-button:hover {
+            color: white;
+
+            text-decoration: underline;
+        }
+
+
+        .forgot {
+            color: #ff5555;
+        }
+
+
+        .forgot:hover {
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- LOGIN CARD -->
+
+    <div class="card">
+
+        <div class="card2">
+
+            <form class="form">
+
+
+                <!-- HEADING -->
+
+                <p id="heading">
+                    MY BANK
+                </p>
+
+
+                <p class="subtitle">
+                    Sign in to your account
+                </p>
+
+
+                <!-- ACCOUNT NUMBER -->
+
+                <div class="field">
+
+                    <svg
+                        viewBox="0 0 16 16"
+                        class="input-icon"
+                        xmlns="http://www.w3.org/2000/svg">
+
+                        <path
+                            d="M0 4a2 2 0 0 1 2-2h12
+                            a2 2 0 0 1 2 2v8
+                            a2 2 0 0 1-2 2H2
+                            a2 2 0 0 1-2-2V4zm2-1
+                            a1 1 0 0 0-1 1v1h14V4
+                            a1 1 0 0 0-1-1H2zm13
+                            4H1v5a1 1 0 0 0 1 1h12
+                            a1 1 0 0 0 1-1V7z">
+                        </path>
+
+                    </svg>
+
+
+                    <input
+                        type="text"
+                        id="loginAccountNumber"
+                        class="input-field"
+                        placeholder="Account Number"
+                        inputmode="numeric"
+                        autocomplete="off">
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="field">
+
+                    <svg
+                        viewBox="0 0 16 16"
+                        class="input-icon"
+                        xmlns="http://www.w3.org/2000/svg">
+
+                        <path
+                            d="M8 1a2 2 0 0 1 2 2v4H6V3
+                            a2 2 0 0 1 2-2zm3 6V3
+                            a3 3 0 0 0-6 0v4
+                            a2 2 0 0 0-2 2v5
+                            a2 2 0 0 0 2 2h6
+                            a2 2 0 0 0 2-2V9
+                            a2 2 0 0 0-2-2z">
+                        </path>
+
+                    </svg>
+
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        class="input-field"
+                        placeholder="Password"
+                        autocomplete="current-password">
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="button"
+                    class="login-button"
+                    onclick="login()">
+
+                    Login
+
+                </button>
+
+
+                <!-- FORGOT PASSWORD / SIGN UP -->
+
+                <div class="bottom-links">
+
+
+                    <!-- FORGOT PASSWORD -->
+
+                    <button
+                        type="button"
+                        class="link-button forgot"
+                        onclick="forgotPassword()">
+
+                        Forgot Password?
+
+                    </button>
+
+
+                    <!-- SIGN UP -->
+
+                    <button
+                        type="button"
+                        class="link-button"
+                        onclick="goToRegister()">
+
+                        Sign Up
+
+                    </button>
+
+
+                </div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="login.js"></script>
+
+
+</body>
+
+</html>
